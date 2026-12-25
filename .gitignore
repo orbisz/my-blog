@@ -1,3 +1,6 @@
 .vuepress/.cache
 .vuepress/.temp
+.vuepress/dist
+.obsidian/
+.DS_Store
 node_modules
