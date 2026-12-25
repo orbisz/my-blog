@@ -32,7 +32,7 @@ export default defineUserConfig({
     lastUpdatedText: "最近更新",
     navbar: [
       { text: "首页", link: "/", icon: "IconHome" },
-      { text: "旅迹地图", link: "http://139.224.208.225/travel/" },
+      { text: "旅途志", link: "http://139.224.208.225/travel/" },
       { text: '留言板', link: '/docs/message-board', icon: 'IconChat' },
       { text: 'CSDN', link: 'https://blog.csdn.net/hywzxy', icon:'IconCSDN' },
       { text: 'Github', link: 'https://github.com/orbisz', icon:'IconGithub' },
