@@ -32,6 +32,19 @@ export default defineUserConfig({
     lastUpdatedText: "最近更新",
     navbar: [
       { text: "首页", link: "/", icon: "IconHome" },
+      {
+        text: "分类",
+        children: [
+          { text: "AI 概念", link: "/categories/AI-Concept/1.html" },
+          { text: "后端开发", link: "/categories/houduankaifa/1.html" },
+          { text: "后端学习", link: "/categories/houduanxuexi/1.html" },
+          { text: "算法", link: "/categories/suanfa/1.html" },
+          { text: "运维", link: "/categories/Operations/1.html" },
+          { text: "参考资料", link: "/categories/reference/1.html" },
+          { text: "杂谈", link: "/categories/zatan/1.html" },
+        ],
+      },
+      { text: "时间轴", link: "/timeline.html" },
       { text: "旅途志", link: "http://139.224.208.225/travel/" },
       { text: '留言板', link: '/docs/message-board', icon: 'IconChat' },
       { text: 'CSDN', link: 'https://blog.csdn.net/hywzxy', icon:'IconCSDN' },
